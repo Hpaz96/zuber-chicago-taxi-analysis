@@ -1,0 +1,24 @@
+# Python
+__pycache__
+.pyc
+.pyo
+.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Entornos virtuales
+venv
+env
+.venv
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+.log
+.tmp
+
+# Archivos de entorno
+.env
