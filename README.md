@@ -85,7 +85,3 @@ El análisis permitió identificar:
 - las empresas de taxis con mayor volumen de viajes
 - los barrios con mayor actividad de transporte
 - evidencia estadística sobre la relación entre clima y duración de viajes
-
----
-
-# 📂 Estructura del proyecto
